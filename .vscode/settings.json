@@ -1,0 +1,13 @@
+{
+  "java.project.sourcePaths": [
+    "01_Basics",
+    "02_Pattern-Printing",
+    "03_Basic-Maths",
+    "04_OOPS",
+    "05_Java_Collections_Framework",
+    "06_Bitwise_Operator",
+    "07_Sorting_Algorithms",
+    "08_Searching_Algorithms",
+    "DSA_Questions/Array Manipulation"
+  ]
+}

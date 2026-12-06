@@ -1,3 +1,5 @@
+package Java_Stack;
+
 import java.util.Stack;
 
 public class Main {

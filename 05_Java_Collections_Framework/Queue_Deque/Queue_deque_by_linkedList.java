@@ -1,3 +1,5 @@
+package Queue_Deque;
+
 import java.util.LinkedList;
 
 public class Queue_deque_by_linkedList{

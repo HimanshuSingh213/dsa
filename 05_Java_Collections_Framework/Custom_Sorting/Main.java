@@ -1,6 +1,7 @@
+package Custom_Sorting;
+
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.Comparator;
 import java.util.List;
 
 class Student implements Comparable<Student> {
